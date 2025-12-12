@@ -12,5 +12,13 @@
     "password": "pass2",
     "expiresAt": "2026-11-30",
     "allowOffline": false
+  },
+
+  {
+    "id": "bb6ca8297497e1ea",
+    "username": "AnsarmissanKing",
+    "password": "Ansarmissan786",
+    "expiresAt": "2026-12-31",
+    "allowOffline": true
   }
 ]
